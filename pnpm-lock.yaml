@@ -43,8 +43,8 @@ importers:
         specifier: 0.8.1
         version: 0.8.1(prettier@3.10.1)
       proto-tailwindcss-clrs:
-        specifier: 0.0.587
-        version: 0.0.587
+        specifier: 0.0.588
+        version: 0.0.588
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -217,8 +217,8 @@ packages:
   '@cspell/dict-node@5.0.9':
     resolution: {integrity: sha512-hO+ga+uYZ/WA4OtiMEyKt5rDUlUyu3nXMf8KVEeqq2msYvAPdldKBGH7lGONg6R/rPhv53Rb+0Y1SLdoK1+7wQ==}
 
-  '@cspell/dict-npm@5.2.58':
-    resolution: {integrity: sha512-N5MP/cnKNFprTwImMxCv3kGtk6LsKzY5U9pc9f/4vDf61+67rY1kwn02/j3BWG1ganWoqelvGIQ40xFdh0Vu6Q==}
+  '@cspell/dict-npm@5.2.59':
+    resolution: {integrity: sha512-TLh621VXkMAz8Ol24Eo/D+TaPD1R03kQhoAOBhbqaqFDmKRTf0akkSw9Jok07tc1ANUsiIXCdXJoREDwwfbbSQ==}
 
   '@cspell/dict-php@4.1.3':
     resolution: {integrity: sha512-41oKzl7rLVrrVZA/Gs0ESnP6KliEX7c+IwaaNmOL3PAoHasFDVEmIFeENIzuDdM12UcHT+MlLkAm3Qw/lS/ERA==}
@@ -553,8 +553,8 @@ packages:
     engines: {node: '>=4'}
     hasBin: true
 
-  fast-equals@6.4.1:
-    resolution: {integrity: sha512-qHLxdeRmasP83VXLGXCyUh7D2bo2WFI/IEB+T0WSf3mwuTD2A5F+HQQmeF+UXCfuLPmqUNYcFJjwAN9JabA6+Q==}
+  fast-equals@6.4.2:
+    resolution: {integrity: sha512-1Eo9b9HM+6kuGB6iebz/LJbg6UfUnN2hvig8WVo9E9mj94hFUsEjBD1NKU2CVmgefRh/MwYDbI5drXM0bv89bw==}
     engines: {node: '>=6.0.0'}
 
   fdir@6.5.0:
@@ -801,8 +801,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  proto-tailwindcss-clrs@0.0.587:
-    resolution: {integrity: sha512-jxDVZDD7DabrsBB7UANftJMc7vAUFgXFpeScYk4qWwx4NgZ241dXAsz1JbjKFfJbbDmrYu4fJPyYy30sOMHvLg==}
+  proto-tailwindcss-clrs@0.0.588:
+    resolution: {integrity: sha512-ipwvjNRkQIa510Q72hsAcOAfGfmKjzlC+dSTAK6/ouo5AnWELPJvl6PWcmQn2bLlwGOWFRdMTgFl8sxbBGeqnw==}
     engines: {node: '>=18'}
 
   quansync@1.0.0:
@@ -1010,7 +1010,7 @@ snapshots:
       '@cspell/dict-markdown': 2.0.18(@cspell/dict-css@4.1.2)(@cspell/dict-html-symbol-entities@4.0.5)(@cspell/dict-html@4.0.16)(@cspell/dict-typescript@3.2.3)
       '@cspell/dict-monkeyc': 1.1.2
       '@cspell/dict-node': 5.0.9
-      '@cspell/dict-npm': 5.2.58
+      '@cspell/dict-npm': 5.2.59
       '@cspell/dict-php': 4.1.3
       '@cspell/dict-powershell': 5.0.17
       '@cspell/dict-public-licenses': 2.0.17
@@ -1138,7 +1138,7 @@ snapshots:
 
   '@cspell/dict-node@5.0.9': {}
 
-  '@cspell/dict-npm@5.2.58': {}
+  '@cspell/dict-npm@5.2.59': {}
 
   '@cspell/dict-php@4.1.3': {}
 
@@ -1346,7 +1346,7 @@ snapshots:
       '@cspell/cspell-types': 10.6.0
       '@streetsidesoftware/auto-resolve-map': 1.0.0
       cspell-trie-lib: 10.6.0(@cspell/cspell-types@10.6.0)
-      fast-equals: 6.4.1
+      fast-equals: 6.4.2
 
   cspell-gitignore@10.6.0:
     dependencies:
@@ -1439,7 +1439,7 @@ snapshots:
 
   esprima@4.0.1: {}
 
-  fast-equals@6.4.1: {}
+  fast-equals@6.4.2: {}
 
   fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
@@ -1574,7 +1574,7 @@ snapshots:
 
   prettier@3.10.1: {}
 
-  proto-tailwindcss-clrs@0.0.587: {}
+  proto-tailwindcss-clrs@0.0.588: {}
 
   quansync@1.0.0: {}
 
