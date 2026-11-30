@@ -1,7 +1,7 @@
 {
   "name": "tinker-lit",
   "private": true,
-  "version": "0.0.661",
+  "version": "0.0.662",
   "type": "module",
   "engines": {
     "node": ">=18"
