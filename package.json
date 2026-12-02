@@ -31,16 +31,16 @@
   "devDependencies": {
     "autoprefixer": "10.7.1",
     "bumpp": "12.3.0",
-    "concurrently": "10.0.7",
-    "cspell": "10.6.0",
+    "concurrently": "10.1.0",
+    "cspell": "10.7.0",
     "only-allow": "1.2.2",
     "pettier": "1.1.0",
     "postcss": "8.5.34",
     "prettier": "3.10.1",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "proto-tailwindcss-clrs": "0.0.589",
+    "proto-tailwindcss-clrs": "0.0.590",
     "tailwindcss": "4.3.5",
-    "vite": "8.4.0",
+    "vite": "8.4.1",
     "yoctocolors": "2.2.0"
   }
 }
